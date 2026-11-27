@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelvin - Personal Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #101d35;
+      color: white;
+      text-align: center;
+    }
+    nav {
+      background-color: #0077b6;
+      padding: 15px;
+      border-radius: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 15px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+    nav a:hover { color: #00ffff; }
+    h1 { color: #35b6ff; font-size: 40px; margin-top: 150px; }
+    p { font-size: 20px; color: #cccccc; line-height: 1.6; }
+    ul { list-style-position: inside; padding-left: 0; }
+    li { margin: 10px 0; }
+    .btn {
+      display: inline-block;
+      background: #35b6ff;
+      color: #101d35;
+      padding: 10px 22px;
+      margin: 8px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    section { padding: 40px 20px; }
+    .cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.card {
+  background: #1a2a4a;
+  border: 1px solid #35b6ff33;
+  border-radius: 12px;
+  padding: 25px;
+  width: 200px;
+  transition: transform .2s;
+}
+.card:hover { transform: translateY(-6px); border-color: #35b6ff; }
+.card h3 { color: #35b6ff; margin-top: 0; }
+.card p { font-size: 15px; }
+.contact-info p { margin: 6px 0; }
+footer { padding: 20px; background: #0b1426; font-size: 14px; color: #888; }
+
+@media (max-width: 600px) {
+  h1 { font-size: 28px; margin-top: 80px; }
+  p { font-size: 17px; }
+  nav a { margin: 8px; font-size: 16px; }
+}
+  .gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  max-width: 950px;
+  margin: 0 auto;
+}
+.gallery figure {
+  margin: 0;
+  width: 280px;
+  background: #1a2a4a;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+.gallery figcaption { padding: 10px; font-size: 15px; color: #ccc; }
+
+.whatsapp-btn {
+  display: inline-block;
+  background: #25d366;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 18px;
+}
+.wa-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  color: white;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  font-size: 28px;
+  line-height: 56px;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,.4);
+}
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h1>Kelvin ICT Solutions</h1>
+    <p>Your Trusted Partner in Technology and ICT Support.</p>
+    <div>
+      <a href="#services" class="btn">Our Services</a>
+      <a href="#contact" class="btn">Contact Us</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am Kelvin, an ICT enthusiast based in Nairobi, Kenya. I am passionate about technology, computer systems, networking and web development.</p>
+  </section>
+
+  <section id="services">
+  <h2>Services</h2>
+  <div class="cards">
+    <div class="card"><h3>Networking</h3><p>Setup and troubleshooting of LAN, Wi-Fi and routers.</p></div>
+    <div class="card"><h3>Software</h3><p>Installation of operating systems and applications.</p></div>
+    <div class="card"><h3>Web Development</h3><p>Simple, fast websites for individuals and small businesses.</p></div>
+    <div class="card"><h3>ICT Support</h3><p>Technical help for computers, printers and more.</p></div>
+  </div>
+</section>
+<section id="work">
+  <h2>My Work</h2>
+  <div class="gallery">
+    <figure><img src="images/repair1.jpg" alt="Computer repair"><figcaption>Laptop repair</figcaption></figure>
+    <figure><img src="images/repair2.jpg" alt="Computer repair"><figcaption>Hardware upgrade</figcaption></figure>
+    <figure><img src="images/repair3.jpg" alt="Computer repair"><figcaption>Computer servicing</figcaption></figure>
+  </div>
+</section>
+<section id="whatsapp">
+  <h2>Chat With Me on WhatsApp</h2>
+  <p>Need a repair or ICT help? Send me a message and I'll respond quickly.</p>
+  <a class="whatsapp-btn" href="https://wa.me/254715421340?text=Hello%20Kelvin%2C%20I%20need%20ICT%20help" target="_blank">💬 Chat on WhatsApp</a>
+</section>
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="contact-info">
+    <p>📍 Nairobi, Kenya</p>
+    <p>📧 kelvinggift22@gmail.com</p>
+    <p>📞 +254 715421340</p>
+  </div>
+  <a href="mailto:kelvinggift22@gmail.com" class="btn">Email Me</a>
+</section>
+
+<footer>© 2026 Kelvin ICT Solutions. All rights reserved.</footer>
+<a class="wa-float" href="https://wa.me/254715421340" target="_blank">💬</a>
+</body>
+</html>
